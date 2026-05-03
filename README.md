@@ -1,4 +1,7 @@
 # Optimierung-der-Kreditvergabe-durch-datenbasierte-Risikoanalyse
+ Kreditrisiken besser zu verstehen, Ausfälle frühzeitig zu erkennen und datenbasierte Entscheidungen in der Kreditvergabe zu ermöglichen.
+
+
 Das Thema lautet:
 „Optimierung der Kreditvergabe durch datenbasierte Risikoanalyse“
 
